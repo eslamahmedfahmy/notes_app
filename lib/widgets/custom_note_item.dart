@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:notes_app/cubits/notes_cubit/notes_cubit.dart';
 import 'package:notes_app/models/note_model.dart';
@@ -30,7 +30,7 @@ class CustomNoteItem extends StatelessWidget {
       child: Container(
         decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(15),
-            color: Color(noteModel[index].color).withOpacity(.8)
+            color: Color(noteModel[index].color).withValues(alpha: .8)
         ),
         child: Padding(
           padding: const EdgeInsets.only(left: 16, top: 20, bottom: 20),
@@ -48,14 +48,14 @@ class CustomNoteItem extends StatelessWidget {
                     noteModel[index].subTitle,
                     maxLines: 4,
                     style: Styles.textStyle20.copyWith(
-                        color: Colors.black.withOpacity(.5), fontSize: 18),
+                        color: Colors.black.withValues(alpha: .5), fontSize: 18),
                   ),
                 ),
                 trailing: IconButton(
                   icon: Icon(
                     Icons.delete,
                     size: 30,
-                    color: Colors.black.withOpacity(.7),
+                    color: Colors.black.withValues(alpha: .7),
                   ),
                   onPressed: () {
                     noteModel[index].delete();
@@ -73,7 +73,7 @@ class CustomNoteItem extends StatelessWidget {
                 child: Text(
                   noteModel[index].date,
                   style: Styles.textStyle16
-                      .copyWith(color: Colors.black.withOpacity(.3)),
+                      .copyWith(color: Colors.black.withValues(alpha: .3)),
                 ),
               ),
             ],

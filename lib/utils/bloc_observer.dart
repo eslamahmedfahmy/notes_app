@@ -1,3 +1,4 @@
+import 'package:material_ui/material_ui.dart';
 import 'package:bloc/bloc.dart';
 
 class MyBlocObserver extends BlocObserver {
@@ -5,36 +6,36 @@ class MyBlocObserver extends BlocObserver {
 
   void onCreate(BlocBase bloc) {
     super.onCreate(bloc);
-    print('onCreate -- cubit: ${bloc.runtimeType}');
+    debugPrint('onCreate -- cubit: ${bloc.runtimeType}');
   }
   @override
   void onEvent(Bloc bloc, Object? event) {
     super.onEvent(bloc, event);
-    print('onEvent -- bloc: ${bloc.runtimeType}, event: $event');
+    debugPrint('onEvent -- bloc: ${bloc.runtimeType}, event: $event');
   }
 
   @override
 
   void onChange(BlocBase bloc, Change change) {
     super.onChange(bloc, change);
-    print('onChange -- cubit: ${bloc.runtimeType}, change: $change');
+    debugPrint('onChange -- cubit: ${bloc.runtimeType}, change: $change');
   }
   @override
   void onTransition(Bloc bloc, Transition transition) {
     super.onTransition(bloc, transition);
-    print('onTransition -- bloc: ${bloc.runtimeType}, transition: $transition');
+    debugPrint('onTransition -- bloc: ${bloc.runtimeType}, transition: $transition');
   }
 
   @override
-
   void onError(BlocBase bloc, Object error, StackTrace stackTrace) {
-    print('onError -- cubit: ${bloc.runtimeType}, error: $error');
+    debugPrint('onError -- cubit: ${bloc.runtimeType}, error: $error');
     super.onError(bloc, error, stackTrace);
+  }
 
-    @override
-    void onClose(Cubit cubit) {
-      super.onClose(cubit);
-      print('onClose -- cubit: ${cubit.runtimeType}');
-    }
+  // Was nested inside onError, so it was never an override and never ran.
+  @override
+  void onClose(BlocBase bloc) {
+    super.onClose(bloc);
+    debugPrint('onClose -- cubit: ${bloc.runtimeType}');
   }
 }

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:notes_app/widgets/notes_view_bod.dart';
 
 class NotesView extends StatelessWidget {

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:notes_app/models/note_model.dart';
 import 'package:notes_app/utils/constans.dart';
 import 'package:notes_app/widgets/custon_circle_color.dart';
@@ -34,7 +34,7 @@ class _EditNoteColorListState extends State<EditNoteColorList> {
 
             child: CustomCircleColor(isActive:currentIndex==index? true:false,color:colors[index] ),onTap: (){
             currentIndex=index;
-            widget.noteModel.color=colors[index].value;
+            widget.noteModel.color=colors[index].toARGB32();
             setState(() {
 
             });
