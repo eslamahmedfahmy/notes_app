@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:notes_app/utils/constans.dart';
 
 class CustomTextFeild extends StatelessWidget {
@@ -29,7 +29,7 @@ class CustomTextFeild extends StatelessWidget {
       decoration: InputDecoration(
         hintText: hint,
 
-        hintStyle: Styles.textStyle16.copyWith(color: kPrimaryColor.withOpacity(.7)),
+        hintStyle: Styles.textStyle16.copyWith(color: kPrimaryColor.withValues(alpha: .7)),
         border: buildBorder(),
         enabledBorder: buildBorder(),
         focusedBorder: buildBorder(kPrimaryColor),
@@ -37,10 +37,9 @@ class CustomTextFeild extends StatelessWidget {
     );
   }
 
-  OutlineInputBorder buildBorder([Color]) {
+  OutlineInputBorder buildBorder([Color? color]) {
     return OutlineInputBorder(
         borderRadius: BorderRadius.circular(16),
-        borderSide: BorderSide(color:Color?? Colors.white)
-    );
+        borderSide: BorderSide(color: color ?? Colors.white));
   }
 }

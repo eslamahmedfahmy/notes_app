@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CustomSearchIcon extends StatelessWidget {
   final Icon icon;
@@ -14,7 +14,7 @@ class CustomSearchIcon extends StatelessWidget {
       width: 46,
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(16),
-        color: Colors.white.withOpacity(.05),
+        color: Colors.white.withValues(alpha: .05),
       ),
       child: IconButton(
         icon:icon,

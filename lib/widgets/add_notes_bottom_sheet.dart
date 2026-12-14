@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:notes_app/cubits/add_note_cubit/add_note_cubit.dart';
 import 'package:notes_app/cubits/add_note_cubit/add_note_states.dart';
@@ -26,7 +26,7 @@ class AddNotBottomSheet extends StatelessWidget {
               ScaffoldMessenger.of(context).showSnackBar(snackBar);
               Navigator.of(context).pop();
             } else if (state is AddNoteFaliureState) {
-              print("error state =${state.message}");
+              debugPrint("error state =${state.message}");
             }
           },
           builder: (context, state) {
