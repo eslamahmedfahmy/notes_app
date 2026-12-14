@@ -45,6 +45,9 @@ What the branch changed to get there:
   `custom_text_feild.dart` (a type used as a parameter name) became `[Color? color]`.
 - The default counter test tapped a counter this app does not have, so it could never pass. It is replaced by a
   widget test that opens the app on a phone-sized surface with the Hive box opened in a temporary directory.
+- `win32` is pinned to 5.15.0 in `dependency_overrides`: the 3.1.3 that `path_provider_windows` pulls in
+  through `hive_flutter` uses `UnmodifiableUint8ListView`, which this Dart SDK removed, and the Android build
+  compiles the Dart code, so the APK step failed on a Windows-only package.
 - Android was on the 2022 Gradle setup, which current Flutter refuses to build, so the APK step would have
   failed. Moved to Gradle 9.5.0 / AGP 9.3.1 / Kotlin 2.4.20 with the same applicationId and namespace.
 - MIT LICENSE, the CI workflow and a `.gitignore`.
