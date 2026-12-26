@@ -18,10 +18,11 @@ class CustomAppBar extends StatelessWidget {
         Text(
           title,
           style: Styles.textStyle30,),
-        CustomSearchIcon(
-          icon:icon,
-          function: onPress,
-        ),
+        if (onPress != null)
+          CustomSearchIcon(
+            icon: icon,
+            function: onPress,
+          ),
       ],
     );
   }

@@ -21,7 +21,7 @@ class AddNoteCubit extends Cubit<AddNoteStates> {
       emit(AddNoteSuccessState());
     }  catch (e) {
       debugPrint("error=${e.toString()}");
-      AddNoteFaliureState(e.toString());
+      emit(AddNoteFaliureState(e.toString()));
     }
   }
 

@@ -7,20 +7,17 @@ class NotesViewBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SafeArea(
+    return const SafeArea(
       child: Padding(
-        padding: const EdgeInsets.only(left: 24, right: 24, top: 10),
+        padding: EdgeInsets.only(left: 24, right: 24, top: 10),
         child: Column(
           children: [
             CustomAppBar(
-              icon: const Icon(Icons.search),
+              icon: Icon(Icons.search),
               title: "Notes",
-              onPress: (){
-
-              },
             ),
 
-            const Expanded(child: CustomListNotesItems()),
+            Expanded(child: CustomListNotesItems()),
           ],
         ),
       ),
