@@ -8,8 +8,8 @@ class CustomTextFeild extends StatelessWidget {
   final void Function(String?)? onSave;
   final Function(String)?onChange;
   const CustomTextFeild({
-    Key? key,required this.hint, this.maxLine=1, this.onSave, this.onChange, this.text="",
-  }) : super(key: key);
+    super.key,required this.hint, this.maxLine=1, this.onSave, this.onChange, this.text="",
+  });
 
   @override
   Widget build(BuildContext context) {

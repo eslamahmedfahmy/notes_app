@@ -7,8 +7,8 @@ import 'custom_note_item.dart';
 
 class CustomListNotesItems extends StatelessWidget {
   const CustomListNotesItems({
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {

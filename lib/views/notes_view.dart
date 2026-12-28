@@ -2,7 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:notes_app/widgets/notes_view_bod.dart';
 
 class NotesView extends StatelessWidget {
-  const NotesView({ Key? key }) : super(key: key);
+  const NotesView({ super.key });
 
   @override
   Widget build(BuildContext context) {

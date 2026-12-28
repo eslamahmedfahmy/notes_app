@@ -3,7 +3,7 @@ import 'package:notes_app/views/notes_view.dart';
 import 'package:notes_app/widgets/add_notes_bottom_sheet.dart';
 
 class NotesApp extends StatelessWidget {
-  const NotesApp({ Key? key }) : super(key: key);
+  const NotesApp({ super.key });
 
   @override
   Widget build(BuildContext context) {
