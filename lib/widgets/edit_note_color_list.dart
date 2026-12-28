@@ -6,8 +6,8 @@ import 'package:notes_app/widgets/custon_circle_color.dart';
 class EditNoteColorList extends StatefulWidget {
   final NoteModel noteModel;
   const EditNoteColorList({
-    Key? key,required this.noteModel,
-  }) : super(key: key);
+    super.key,required this.noteModel,
+  });
 
   @override
   State<EditNoteColorList> createState() => _EditNoteColorListState();

@@ -8,10 +8,10 @@ import 'package:notes_app/utils/constans.dart';
 class AddNoteCubit extends Cubit<AddNoteStates> {
   AddNoteCubit() : super(AddNoteInitialState());
 
-  static AddNoteCubit get(context)=>BlocProvider.of(context);
+  static AddNoteCubit get(BuildContext context)=>BlocProvider.of(context);
 
   Color color=const Color(0xfff4a261);
-  addNote(NoteModel note)async{
+  Future<void> addNote(NoteModel note)async{
     emit(AddNoteLoadingState());
     note.color=color.toARGB32();
     try {

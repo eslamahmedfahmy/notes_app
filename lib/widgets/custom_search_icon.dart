@@ -4,8 +4,8 @@ class CustomSearchIcon extends StatelessWidget {
   final Icon icon;
   final Function()? function;
   const CustomSearchIcon({
-    Key? key,required this.icon, this.function,
-  }) : super(key: key);
+    super.key,required this.icon, this.function,
+  });
 
   @override
   Widget build(BuildContext context) {

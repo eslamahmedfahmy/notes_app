@@ -8,7 +8,7 @@ import 'package:notes_app/widgets/edit_note_color_list.dart';
 
 class EditNoteViewBody extends StatefulWidget {
   final NoteModel noteModel;
-  const EditNoteViewBody({Key? key, required this.noteModel}) : super(key: key);
+  const EditNoteViewBody({super.key, required this.noteModel});
 
   @override
   State<EditNoteViewBody> createState() => _EditNoteViewBodyState();

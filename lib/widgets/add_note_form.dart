@@ -12,8 +12,8 @@ import 'package:notes_app/widgets/custom_text_feild.dart';
 
 class AddNoteForm extends StatefulWidget {
   const AddNoteForm({
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   State<AddNoteForm> createState() => _AddNoteFormState();

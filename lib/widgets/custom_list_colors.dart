@@ -6,8 +6,8 @@ import 'package:notes_app/widgets/custon_circle_color.dart';
 
 class CustomListOfColors extends StatefulWidget {
   const CustomListOfColors({
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   State<CustomListOfColors> createState() => _CustomListOfColorsState();

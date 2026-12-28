@@ -4,8 +4,8 @@ class CustomCircleColor extends StatelessWidget {
   final bool isActive;
   final Color color;
   const CustomCircleColor({
-    Key? key,required this.isActive,required this.color,
-  }) : super(key: key);
+    super.key,required this.isActive,required this.color,
+  });
 
   @override
   Widget build(BuildContext context) {

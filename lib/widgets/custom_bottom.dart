@@ -4,8 +4,7 @@ import 'package:notes_app/utils/constans.dart';
 class CustomButton extends StatelessWidget {
   final bool isLoading;
   final void Function()? onTap;
-  const CustomButton({Key? key, this.onTap, this.isLoading = false})
-      : super(key: key);
+  const CustomButton({super.key, this.onTap, this.isLoading = false});
 
   @override
   Widget build(BuildContext context) {

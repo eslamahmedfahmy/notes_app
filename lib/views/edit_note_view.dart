@@ -4,7 +4,7 @@ import 'package:notes_app/widgets/edit_note_view_body.dart';
 
 class EditNoteView extends StatelessWidget {
   final NoteModel noteModel;
-  const EditNoteView({ Key? key,required this.noteModel }) : super(key: key);
+  const EditNoteView({ super.key,required this.noteModel });
 
   @override
   Widget build(BuildContext context) {

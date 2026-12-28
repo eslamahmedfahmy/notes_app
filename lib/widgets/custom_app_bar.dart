@@ -7,8 +7,8 @@ class CustomAppBar extends StatelessWidget {
   final String title;
   final void Function()? onPress;
   const CustomAppBar({
-    Key? key,required this.icon,required this.title, this.onPress,
-  }) : super(key: key);
+    super.key,required this.icon,required this.title, this.onPress,
+  });
 
   @override
   Widget build(BuildContext context) {

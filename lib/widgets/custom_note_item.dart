@@ -9,10 +9,10 @@ class CustomNoteItem extends StatelessWidget {
   final List<NoteModel> noteModel;
   final int index;
   const CustomNoteItem({
-    Key? key,
+    super.key,
     required this.noteModel,
     required this.index,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {
